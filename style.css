@@ -1,0 +1,7 @@
+body{font:14px/1.5 system-ui,sans-serif;margin:16px;color:#14213d;background:#fff}
+h1{font-size:18px;margin:0 0 12px}
+button{font:inherit;padding:8px 12px;margin:0 6px 8px 0;border:1px solid #14213d;border-radius:4px;background:#fff;color:#14213d;cursor:pointer}
+button.main{background:#14213d;color:#fff}
+input{font:inherit;width:100%;box-sizing:border-box;padding:6px;margin:2px 0 12px}
+.q{border-top:1px solid #ccd;padding:12px 0;white-space:pre-wrap}
+.ans{background:#fff3a3}

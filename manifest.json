@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Quiz Study Helper",
+  "version": "1.0",
+  "description": "Highlight AI-suggested answers on practice quizzes and save questions for revision.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["https://*/*", "http://localhost/*"],
+  "action": { "default_popup": "popup.html" },
+  "options_page": "options.html",
+  "background": { "service_worker": "background.js" }
+}
